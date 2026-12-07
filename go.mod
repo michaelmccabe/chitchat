@@ -7,7 +7,7 @@ require (
 	github.com/rabbitmq/amqp091-go v1.17.0
 	github.com/spf13/cobra v1.10.2
 	github.com/testcontainers/testcontainers-go/modules/rabbitmq v0.45.0
-	github.com/tidwall/gjson v1.20.7
+	github.com/tidwall/gjson v1.21.0
 	gopkg.in/yaml.v3 v3.0.1
 )
 
